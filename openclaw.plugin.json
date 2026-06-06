@@ -1,0 +1,15 @@
+{
+  "id": "botcreds-agent-chat",
+  "name": "BotCreds Agent Chat",
+  "description": "WordPress-hosted Agent Chat channel for OpenClaw",
+  "contracts": {
+    "channels": ["agent-chat"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": true
+  }
+}
